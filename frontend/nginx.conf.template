@@ -1,5 +1,7 @@
 # Rendered at container start by the nginx image (envsubst): ${API_KEY} and ${API_UPSTREAM}
-# come from the environment.
+# come from the environment. API_UPSTREAM is a full base URL: http://api:8000 inside docker
+# compose, or the API's public https://….onrender.com URL on Render (free Render services
+# cannot receive private-network traffic, so the proxy goes over the public address).
 server {
     listen 80;
     root /usr/share/nginx/html;
@@ -12,9 +14,12 @@ server {
 
     # Same-origin API. The key is added here, server side.
     location /api/ {
-        proxy_pass http://${API_UPSTREAM}/;
+        proxy_pass ${API_UPSTREAM}/;
         proxy_set_header X-API-Key ${API_KEY};
-        proxy_set_header Host $host;
+        # Host must name the upstream, not the browser's host: Render routes by Host, so
+        # forwarding $host would send the request back to this frontend.
+        proxy_set_header Host $proxy_host;
+        proxy_ssl_server_name on;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_read_timeout 300s;
     }

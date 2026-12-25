@@ -1,0 +1,43 @@
+# Render Blueprint (New → Blueprint in the Render dashboard). Free plan only; see DECISIONS.md D-072.
+#   - Postgres is Neon's free tier (Render's free Postgres is deleted after 30 days).
+#   - The daily worker runs on GitHub Actions (.github/workflows/daily.yml): Render has no free
+#     background workers or cron jobs.
+# Values marked `sync: false` are secrets you enter in the dashboard; they never live in git.
+services:
+  - type: web
+    name: h0-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: prod
+      - key: DATABASE_URL # Neon string, starting postgresql+psycopg:// and ending ?sslmode=require
+        sync: false
+      - key: API_KEY
+        generateValue: true
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY
+        sync: false
+
+  - type: web
+    name: h0-frontend
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./frontend/Dockerfile
+    dockerContext: ./frontend
+    envVars:
+      - key: PORT # nginx listens on 80
+        value: "80"
+      - key: API_KEY
+        fromService:
+          type: web
+          name: h0-api
+          envVarKey: API_KEY
+      - key: API_UPSTREAM # the API's public URL, e.g. https://h0-api.onrender.com (no trailing slash)
+        sync: false

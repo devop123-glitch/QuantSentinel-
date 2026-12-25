@@ -1,0 +1,29 @@
+# The deployed stack's background worker (DECISIONS.md D-072): one daily cycle — incremental
+# ingestion, then the watchlist re-check — against the hosted database. Render's free plan has
+# no workers or cron jobs, and a scheduled Actions run does the same job for free.
+name: daily-ingestion
+
+on:
+  schedule:
+    - cron: "0 11 * * 1-5" # 16:30 IST on weekdays, after the NSE close (GitHub may start it late)
+  workflow_dispatch: # "Run workflow" button, for a manual run
+
+concurrency:
+  group: daily-ingestion
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.12.9" # same uv as the Dockerfile
+      - run: uv sync --frozen --no-dev
+      - name: Daily cycle
+        run: uv run --no-dev python -m backend.worker --once
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          APP_ENV: prod

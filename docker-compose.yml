@@ -80,7 +80,7 @@ services:
   frontend:
     build: ./frontend
     environment:
-      API_UPSTREAM: api:8000
+      API_UPSTREAM: http://api:8000
       API_KEY: ${API_KEY:-change-me}
     ports:
       - "${FRONTEND_HOST_PORT:-3000}:80"

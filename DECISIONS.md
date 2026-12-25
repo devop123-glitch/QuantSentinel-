@@ -47,6 +47,23 @@ runs a private Postgres cluster on port 5433; Docker Compose publishes on the sa
 *Why:* Docker Desktop did not start on the development machine, and the port avoids a clash
 with an existing local Postgres on 5432.
 
+**D-072 — Hosting: Render web services + Neon Postgres + a GitHub Actions daily job.**
+`render.yaml` defines two free Docker web services: the API, which migrates and then serves,
+and the nginx frontend, which still adds `X-API-Key` on the server side. The database is
+Neon's free Postgres. The worker's daily cycle runs as a scheduled GitHub Actions workflow
+(`backend.worker --once`). The initial 10-year seed is loaded from the development machine,
+not from the cloud.
+*Why:* the free-only rule. Render's free Postgres is deleted after 30 days, and its free plan
+has no background workers or cron jobs. Free Render services cannot receive private-network
+traffic, so the frontend proxies to the API's public HTTPS URL, with `Host` set to the
+upstream. NSE endpoints often refuse requests from datacenter IPs, so the seed runs from a
+home connection. In the daily job, yfinance, the last price source, is the fallback if the
+NSE refuses.
+*Limits:* free services sleep after about 15 idle minutes, so the first request is slow. An
+instance has 512 MB of RAM, less than the sandbox's 1536 MB cap for strategy code, so a
+heavy strategy can restart the API. Behind the proxy, the rate limiter sees one client
+address, so all visitors share the limits.
+
 ## Data layer
 
 **D-010 — Sources are reconciled on returns, not price levels.** Yahoo's "Close" is already

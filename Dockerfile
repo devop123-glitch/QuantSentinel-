@@ -20,8 +20,14 @@ COPY alembic ./alembic
 COPY alembic.ini ./
 RUN uv sync --frozen --no-dev
 
+# The agents read the NIFTY universe and holiday calendar from data/reference at request time.
+# docker compose also mounts ./data over this, but hosts without volumes (Render) need it baked in.
+COPY data/reference ./data/reference
+
 RUN useradd --create-home appuser && chown -R appuser /app
 USER appuser
 
 EXPOSE 8000
-CMD ["uvicorn", "backend.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+# Migrate, then serve. $PORT is set by hosts such as Render; locally it falls back to 8000.
+# (docker compose overrides this command for the api and worker services.)
+CMD ["sh", "-c", "alembic upgrade head && exec uvicorn backend.api.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
