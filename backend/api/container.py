@@ -88,6 +88,10 @@ def _postgres_checkpointer(
         max_size=8,
         open=True,
         timeout=5,  # fail fast when Postgres is down instead of hanging startup
+        # Test each connection before handing it out (like SQLAlchemy's pool_pre_ping): a
+        # serverless Postgres such as Neon closes idle connections when it scales to zero,
+        # and a stale one would fail the run with AdminShutdown.
+        check=ConnectionPool.check_connection,
         # autocommit + dict rows are what PostgresSaver expects from its connections.
         kwargs={"autocommit": True, "prepare_threshold": 0, "row_factory": dict_row},
     )

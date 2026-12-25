@@ -63,6 +63,10 @@ NSE refuses.
 instance has 512 MB of RAM, less than the sandbox's 1536 MB cap for strategy code, so a
 heavy strategy can restart the API. Behind the proxy, the rate limiter sees one client
 address, so all visitors share the limits.
+*Neon closes idle connections when it scales to zero,* so both connection pools test a
+connection before using it: SQLAlchemy with `pool_pre_ping`, and the LangGraph checkpointer's
+psycopg pool with `check=ConnectionPool.check_connection`. Without that check, the first run
+after an idle spell failed with `AdminShutdown`.
 
 ## Data layer
 
