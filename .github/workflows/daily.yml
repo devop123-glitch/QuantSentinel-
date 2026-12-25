@@ -16,6 +16,8 @@ jobs:
   daily:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    env:
+      UV_PYTHON: "3.12" # same Python as the Dockerfile and local dev (uv would pick the newest)
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
@@ -23,7 +25,13 @@ jobs:
           version: "0.12.9" # same uv as the Dockerfile
       - run: uv sync --frozen --no-dev
       - name: Daily cycle
-        run: uv run --no-dev python -m backend.worker --once
+        # A missing secret arrives as an empty string; say so instead of a URL parse error.
+        run: |
+          if [ -z "$DATABASE_URL" ]; then
+            echo "::error::The DATABASE_URL repository secret is not set (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+          uv run --no-dev python -m backend.worker --once
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           APP_ENV: prod
