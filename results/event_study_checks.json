@@ -1,0 +1,8 @@
+{
+ "n_seeds": 200,
+ "alpha": 0.05,
+ "n_events_per_run": 20,
+ "no_effect_detection_rate": 0.06,
+ "planted_1pct_detection_rate": 0.55,
+ "planted_2pct_detection_rate": 0.98
+}

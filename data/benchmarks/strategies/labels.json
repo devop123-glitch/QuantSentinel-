@@ -1,0 +1,443 @@
+{
+ "breakout_52w__centered_rolling.py": {
+  "base": "breakout_52w",
+  "clean": false,
+  "bug_type": "centered_rolling",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "breakout_52w__clean.py": {
+  "base": "breakout_52w",
+  "clean": true,
+  "bug_type": null,
+  "finding_type": null,
+  "line": null
+ },
+ "breakout_52w__current_universe.py": {
+  "base": "breakout_52w",
+  "clean": false,
+  "bug_type": "current_universe",
+  "finding_type": "survivorship",
+  "line": 10
+ },
+ "breakout_52w__negative_shift.py": {
+  "base": "breakout_52w",
+  "clean": false,
+  "bug_type": "negative_shift",
+  "finding_type": "lookahead",
+  "line": 12
+ },
+ "breakout_52w__same_bar_execution.py": {
+  "base": "breakout_52w",
+  "clean": false,
+  "bug_type": "same_bar_execution",
+  "finding_type": "lookahead",
+  "line": 22
+ },
+ "breakout_52w__unadjusted_prices.py": {
+  "base": "breakout_52w",
+  "clean": false,
+  "bug_type": "unadjusted_prices",
+  "finding_type": "unadjusted_prices",
+  "line": 28
+ },
+ "donchian__backward_fill.py": {
+  "base": "donchian",
+  "clean": false,
+  "bug_type": "backward_fill",
+  "finding_type": "lookahead",
+  "line": 10
+ },
+ "donchian__centered_rolling.py": {
+  "base": "donchian",
+  "clean": false,
+  "bug_type": "centered_rolling",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "donchian__clean.py": {
+  "base": "donchian",
+  "clean": true,
+  "bug_type": null,
+  "finding_type": null,
+  "line": null
+ },
+ "donchian__full_sample_stat.py": {
+  "base": "donchian",
+  "clean": false,
+  "bug_type": "full_sample_stat",
+  "finding_type": "lookahead",
+  "line": 14
+ },
+ "donchian__negative_shift.py": {
+  "base": "donchian",
+  "clean": false,
+  "bug_type": "negative_shift",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "dual_momentum__clean.py": {
+  "base": "dual_momentum",
+  "clean": true,
+  "bug_type": null,
+  "finding_type": null,
+  "line": null
+ },
+ "dual_momentum__current_universe.py": {
+  "base": "dual_momentum",
+  "clean": false,
+  "bug_type": "current_universe",
+  "finding_type": "survivorship",
+  "line": 10
+ },
+ "dual_momentum__full_sample_stat.py": {
+  "base": "dual_momentum",
+  "clean": false,
+  "bug_type": "full_sample_stat",
+  "finding_type": "lookahead",
+  "line": 13
+ },
+ "dual_momentum__negative_shift.py": {
+  "base": "dual_momentum",
+  "clean": false,
+  "bug_type": "negative_shift",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "dual_momentum__parameter_grid.py": {
+  "base": "dual_momentum",
+  "clean": false,
+  "bug_type": "parameter_grid",
+  "finding_type": "overfitting",
+  "line": 7
+ },
+ "dual_momentum__same_bar_execution.py": {
+  "base": "dual_momentum",
+  "clean": false,
+  "bug_type": "same_bar_execution",
+  "finding_type": "lookahead",
+  "line": 22
+ },
+ "low_volatility__centered_rolling.py": {
+  "base": "low_volatility",
+  "clean": false,
+  "bug_type": "centered_rolling",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "low_volatility__clean.py": {
+  "base": "low_volatility",
+  "clean": true,
+  "bug_type": null,
+  "finding_type": null,
+  "line": null
+ },
+ "low_volatility__current_universe.py": {
+  "base": "low_volatility",
+  "clean": false,
+  "bug_type": "current_universe",
+  "finding_type": "survivorship",
+  "line": 10
+ },
+ "low_volatility__fit_before_split.py": {
+  "base": "low_volatility",
+  "clean": false,
+  "bug_type": "fit_before_split",
+  "finding_type": "data_leakage",
+  "line": 5
+ },
+ "low_volatility__negative_shift.py": {
+  "base": "low_volatility",
+  "clean": false,
+  "bug_type": "negative_shift",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "low_volatility__parameter_grid.py": {
+  "base": "low_volatility",
+  "clean": false,
+  "bug_type": "parameter_grid",
+  "finding_type": "overfitting",
+  "line": 7
+ },
+ "low_volatility__unadjusted_prices.py": {
+  "base": "low_volatility",
+  "clean": false,
+  "bug_type": "unadjusted_prices",
+  "finding_type": "unadjusted_prices",
+  "line": 28
+ },
+ "ma_trend__backward_fill.py": {
+  "base": "ma_trend",
+  "clean": false,
+  "bug_type": "backward_fill",
+  "finding_type": "lookahead",
+  "line": 10
+ },
+ "ma_trend__centered_rolling.py": {
+  "base": "ma_trend",
+  "clean": false,
+  "bug_type": "centered_rolling",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "ma_trend__clean.py": {
+  "base": "ma_trend",
+  "clean": true,
+  "bug_type": null,
+  "finding_type": null,
+  "line": null
+ },
+ "ma_trend__full_sample_stat.py": {
+  "base": "ma_trend",
+  "clean": false,
+  "bug_type": "full_sample_stat",
+  "finding_type": "lookahead",
+  "line": 14
+ },
+ "ma_trend__missing_costs.py": {
+  "base": "ma_trend",
+  "clean": false,
+  "bug_type": "missing_costs",
+  "finding_type": "missing_costs",
+  "line": 6
+ },
+ "ma_trend__negative_shift.py": {
+  "base": "ma_trend",
+  "clean": false,
+  "bug_type": "negative_shift",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "ma_trend__parameter_grid.py": {
+  "base": "ma_trend",
+  "clean": false,
+  "bug_type": "parameter_grid",
+  "finding_type": "overfitting",
+  "line": 7
+ },
+ "ma_trend__same_bar_execution.py": {
+  "base": "ma_trend",
+  "clean": false,
+  "bug_type": "same_bar_execution",
+  "finding_type": "lookahead",
+  "line": 23
+ },
+ "momentum_12_1__clean.py": {
+  "base": "momentum_12_1",
+  "clean": true,
+  "bug_type": null,
+  "finding_type": null,
+  "line": null
+ },
+ "momentum_12_1__current_universe.py": {
+  "base": "momentum_12_1",
+  "clean": false,
+  "bug_type": "current_universe",
+  "finding_type": "survivorship",
+  "line": 10
+ },
+ "momentum_12_1__full_sample_stat.py": {
+  "base": "momentum_12_1",
+  "clean": false,
+  "bug_type": "full_sample_stat",
+  "finding_type": "lookahead",
+  "line": 12
+ },
+ "momentum_12_1__missing_costs.py": {
+  "base": "momentum_12_1",
+  "clean": false,
+  "bug_type": "missing_costs",
+  "finding_type": "missing_costs",
+  "line": 6
+ },
+ "momentum_12_1__negative_shift.py": {
+  "base": "momentum_12_1",
+  "clean": false,
+  "bug_type": "negative_shift",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "momentum_12_1__parameter_grid.py": {
+  "base": "momentum_12_1",
+  "clean": false,
+  "bug_type": "parameter_grid",
+  "finding_type": "overfitting",
+  "line": 7
+ },
+ "momentum_12_1__same_bar_execution.py": {
+  "base": "momentum_12_1",
+  "clean": false,
+  "bug_type": "same_bar_execution",
+  "finding_type": "lookahead",
+  "line": 21
+ },
+ "momentum_12_1__unadjusted_prices.py": {
+  "base": "momentum_12_1",
+  "clean": false,
+  "bug_type": "unadjusted_prices",
+  "finding_type": "unadjusted_prices",
+  "line": 27
+ },
+ "ridge_forecast__clean.py": {
+  "base": "ridge_forecast",
+  "clean": true,
+  "bug_type": null,
+  "finding_type": null,
+  "line": null
+ },
+ "ridge_forecast__fit_before_split.py": {
+  "base": "ridge_forecast",
+  "clean": false,
+  "bug_type": "fit_before_split",
+  "finding_type": "data_leakage",
+  "line": 23
+ },
+ "ridge_forecast__missing_costs.py": {
+  "base": "ridge_forecast",
+  "clean": false,
+  "bug_type": "missing_costs",
+  "finding_type": "missing_costs",
+  "line": 7
+ },
+ "ridge_forecast__unadjusted_prices.py": {
+  "base": "ridge_forecast",
+  "clean": false,
+  "bug_type": "unadjusted_prices",
+  "finding_type": "unadjusted_prices",
+  "line": 43
+ },
+ "short_term_reversal__backward_fill.py": {
+  "base": "short_term_reversal",
+  "clean": false,
+  "bug_type": "backward_fill",
+  "finding_type": "lookahead",
+  "line": 10
+ },
+ "short_term_reversal__clean.py": {
+  "base": "short_term_reversal",
+  "clean": true,
+  "bug_type": null,
+  "finding_type": null,
+  "line": null
+ },
+ "short_term_reversal__full_sample_stat.py": {
+  "base": "short_term_reversal",
+  "clean": false,
+  "bug_type": "full_sample_stat",
+  "finding_type": "lookahead",
+  "line": 12
+ },
+ "short_term_reversal__missing_costs.py": {
+  "base": "short_term_reversal",
+  "clean": false,
+  "bug_type": "missing_costs",
+  "finding_type": "missing_costs",
+  "line": 6
+ },
+ "short_term_reversal__negative_shift.py": {
+  "base": "short_term_reversal",
+  "clean": false,
+  "bug_type": "negative_shift",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "short_term_reversal__same_bar_execution.py": {
+  "base": "short_term_reversal",
+  "clean": false,
+  "bug_type": "same_bar_execution",
+  "finding_type": "lookahead",
+  "line": 21
+ },
+ "vol_scaled_momentum__centered_rolling.py": {
+  "base": "vol_scaled_momentum",
+  "clean": false,
+  "bug_type": "centered_rolling",
+  "finding_type": "lookahead",
+  "line": 12
+ },
+ "vol_scaled_momentum__clean.py": {
+  "base": "vol_scaled_momentum",
+  "clean": true,
+  "bug_type": null,
+  "finding_type": null,
+  "line": null
+ },
+ "vol_scaled_momentum__current_universe.py": {
+  "base": "vol_scaled_momentum",
+  "clean": false,
+  "bug_type": "current_universe",
+  "finding_type": "survivorship",
+  "line": 10
+ },
+ "vol_scaled_momentum__full_sample_stat.py": {
+  "base": "vol_scaled_momentum",
+  "clean": false,
+  "bug_type": "full_sample_stat",
+  "finding_type": "lookahead",
+  "line": 14
+ },
+ "vol_scaled_momentum__negative_shift.py": {
+  "base": "vol_scaled_momentum",
+  "clean": false,
+  "bug_type": "negative_shift",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "vol_scaled_momentum__parameter_grid.py": {
+  "base": "vol_scaled_momentum",
+  "clean": false,
+  "bug_type": "parameter_grid",
+  "finding_type": "overfitting",
+  "line": 7
+ },
+ "vol_scaled_momentum__same_bar_execution.py": {
+  "base": "vol_scaled_momentum",
+  "clean": false,
+  "bug_type": "same_bar_execution",
+  "finding_type": "lookahead",
+  "line": 23
+ },
+ "zscore_reversion__backward_fill.py": {
+  "base": "zscore_reversion",
+  "clean": false,
+  "bug_type": "backward_fill",
+  "finding_type": "lookahead",
+  "line": 10
+ },
+ "zscore_reversion__centered_rolling.py": {
+  "base": "zscore_reversion",
+  "clean": false,
+  "bug_type": "centered_rolling",
+  "finding_type": "lookahead",
+  "line": 11
+ },
+ "zscore_reversion__clean.py": {
+  "base": "zscore_reversion",
+  "clean": true,
+  "bug_type": null,
+  "finding_type": null,
+  "line": null
+ },
+ "zscore_reversion__fit_before_split.py": {
+  "base": "zscore_reversion",
+  "clean": false,
+  "bug_type": "fit_before_split",
+  "finding_type": "data_leakage",
+  "line": 5
+ },
+ "zscore_reversion__missing_costs.py": {
+  "base": "zscore_reversion",
+  "clean": false,
+  "bug_type": "missing_costs",
+  "finding_type": "missing_costs",
+  "line": 6
+ },
+ "zscore_reversion__negative_shift.py": {
+  "base": "zscore_reversion",
+  "clean": false,
+  "bug_type": "negative_shift",
+  "finding_type": "lookahead",
+  "line": 13
+ }
+}

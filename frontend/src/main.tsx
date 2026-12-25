@@ -1,0 +1,21 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
+
+// Fonts are bundled (variable woff2 files from npm), not fetched from a CDN at runtime.
+import "@fontsource-variable/inter";
+import "@fontsource-variable/jetbrains-mono";
+
+import App from "./App";
+import "./index.css";
+import { initTheme } from "./theme";
+
+initTheme();
+
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>
+  </StrictMode>,
+);

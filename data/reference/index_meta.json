@@ -1,0 +1,9 @@
+{
+  "NIFTY 50": {
+    "changes_file": "nifty50_changes.csv",
+    "snapshot_file": "nifty50_constituents.csv",
+    "snapshot_url": "https://niftyindices.com/IndexConstituent/ind_nifty50list.csv",
+    "coverage_start": "2019-03-29",
+    "notes": "Changes curated from NSE Indices press releases, cross-checked against the Wikipedia NIFTY 50 replacement table (Nov 2026). Membership before coverage_start is unknown, so index-universe tests must start on/after it. The temporary inclusion of JIOFIN after the July 2023 Reliance demerger (a 51st constituent for a few weeks) is deliberately omitted."
+  }
+}

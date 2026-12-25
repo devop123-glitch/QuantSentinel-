@@ -1,0 +1,101 @@
+# H₀ — one-command stack.
+#   docker compose up -d --build                  -> postgres, redis, api, worker, frontend
+#   docker compose --profile llm up -d --build    -> also runs Ollama (local, free LLM)
+#   docker compose run --rm api python -m backend.data_layer.ingest seed --years 10
+#
+# Open http://localhost:3000 (UI) or http://localhost:8000/docs (API).
+
+name: h0
+
+x-backend: &backend
+  build: .
+  env_file:
+    - path: .env
+      required: false
+  environment: &backend-env
+    # Inside the compose network, services are reached by name on their container ports.
+    DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-h0}:${POSTGRES_PASSWORD:-h0}@postgres:5432/${POSTGRES_DB:-h0}
+    REDIS_URL: redis://redis:6379/0
+    OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}
+  volumes:
+    - ./data:/app/data
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-h0}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-h0}
+      POSTGRES_DB: ${POSTGRES_DB:-h0}
+    # Host port defaults to 5433 so it does not clash with a locally installed Postgres.
+    ports:
+      - "${POSTGRES_HOST_PORT:-5433}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-h0} -d ${POSTGRES_DB:-h0}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "${REDIS_HOST_PORT:-6379}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    <<: *backend
+    command: >
+      sh -c "alembic upgrade head &&
+             uvicorn backend.api.main:app --host 0.0.0.0 --port 8000"
+    ports:
+      - "${API_HOST_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=4)"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    # The sandbox for user strategy code relies on this container being unprivileged.
+    security_opt:
+      - no-new-privileges:true
+
+  # Daily ingestion after the NSE close, then the watchlist re-check.
+  worker:
+    <<: *backend
+    command: python -m backend.worker
+    depends_on:
+      postgres:
+        condition: service_healthy
+      api:
+        condition: service_healthy  # migrations have run
+
+  frontend:
+    build: ./frontend
+    environment:
+      API_UPSTREAM: api:8000
+      API_KEY: ${API_KEY:-change-me}
+    ports:
+      - "${FRONTEND_HOST_PORT:-3000}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["llm"]
+    ports:
+      - "${OLLAMA_HOST_PORT:-11434}:11434"
+    volumes:
+      - ollama:/root/.ollama
+
+volumes:
+  pgdata:
+  ollama:

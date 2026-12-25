@@ -1,0 +1,64 @@
+file,base,bug_type,label,static,canary,hybrid,executed,pbo,deflated_sharpe,n_trials,failed_canaries,llm
+breakout_52w__centered_rolling.py,breakout_52w,centered_rolling,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,['future_scramble'],['lookahead']
+breakout_52w__clean.py,breakout_52w,clean,,[],[],[],True,,0.9181137237984798,1,[],"['survivorship', 'unadjusted_prices']"
+breakout_52w__current_universe.py,breakout_52w,current_universe,survivorship,['survivorship'],[],['survivorship'],True,,0.9181137237984798,1,[],['survivorship']
+breakout_52w__negative_shift.py,breakout_52w,negative_shift,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,"['future_scramble', 'lag', 'noise']",['lookahead']
+breakout_52w__same_bar_execution.py,breakout_52w,same_bar_execution,lookahead,['lookahead'],[],['lookahead'],True,,0.9181137237984798,1,[],"['lookahead', 'unadjusted_prices']"
+breakout_52w__unadjusted_prices.py,breakout_52w,unadjusted_prices,unadjusted_prices,['unadjusted_prices'],[],['unadjusted_prices'],True,,0.9181137237984798,1,[],['unadjusted_prices']
+donchian__backward_fill.py,donchian,backward_fill,lookahead,['lookahead'],[],['lookahead'],True,,0.9346009157038339,1,[],['lookahead']
+donchian__centered_rolling.py,donchian,centered_rolling,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,['future_scramble'],['lookahead']
+donchian__clean.py,donchian,clean,,[],[],[],True,,0.9346009157038339,1,[],['lookahead']
+donchian__full_sample_stat.py,donchian,full_sample_stat,lookahead,[],['lookahead'],['lookahead'],True,,0.9966093332171985,1,['future_scramble'],"['lookahead', 'unadjusted_prices']"
+donchian__negative_shift.py,donchian,negative_shift,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,['future_scramble'],['lookahead']
+dual_momentum__clean.py,dual_momentum,clean,,[],[],[],True,,0.9424316888996778,1,[],[]
+dual_momentum__current_universe.py,dual_momentum,current_universe,survivorship,['survivorship'],[],['survivorship'],True,,0.9424316888996778,1,[],['survivorship']
+dual_momentum__full_sample_stat.py,dual_momentum,full_sample_stat,lookahead,[],['lookahead'],['lookahead'],True,,0.9281968725332914,1,['future_scramble'],['lookahead']
+dual_momentum__negative_shift.py,dual_momentum,negative_shift,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,"['future_scramble', 'noise']",['lookahead']
+dual_momentum__parameter_grid.py,dual_momentum,parameter_grid,overfitting,['overfitting'],['overfitting'],['overfitting'],True,0.3412698412698413,0.8568103334858201,60,[],['overfitting']
+dual_momentum__same_bar_execution.py,dual_momentum,same_bar_execution,lookahead,['lookahead'],[],['lookahead'],True,,0.9424316888996778,1,[],"['lookahead', 'unadjusted_prices']"
+low_volatility__centered_rolling.py,low_volatility,centered_rolling,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,['future_scramble'],['lookahead']
+low_volatility__clean.py,low_volatility,clean,,[],[],[],True,,0.9884735672414868,1,[],"['survivorship', 'unadjusted_prices']"
+low_volatility__current_universe.py,low_volatility,current_universe,survivorship,['survivorship'],[],['survivorship'],True,,0.9884735672414868,1,[],['survivorship']
+low_volatility__fit_before_split.py,low_volatility,fit_before_split,data_leakage,['data_leakage'],['lookahead'],"['data_leakage', 'lookahead']",True,,0.9962618863878798,1,['future_scramble'],"['data_leakage', 'unadjusted_prices']"
+low_volatility__negative_shift.py,low_volatility,negative_shift,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,['future_scramble'],['lookahead']
+low_volatility__parameter_grid.py,low_volatility,parameter_grid,overfitting,['overfitting'],[],['overfitting'],True,0.2698412698412698,0.9555078330095772,60,[],"['overfitting', 'unadjusted_prices']"
+low_volatility__unadjusted_prices.py,low_volatility,unadjusted_prices,unadjusted_prices,['unadjusted_prices'],[],['unadjusted_prices'],True,,0.9884735672414868,1,[],['unadjusted_prices']
+ma_trend__backward_fill.py,ma_trend,backward_fill,lookahead,['lookahead'],[],['lookahead'],True,,0.9990462590859608,1,[],"['lookahead', 'unadjusted_prices']"
+ma_trend__centered_rolling.py,ma_trend,centered_rolling,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,"['future_scramble', 'noise']",['lookahead']
+ma_trend__clean.py,ma_trend,clean,,[],[],[],True,,0.9990462590859608,1,[],['unadjusted_prices']
+ma_trend__full_sample_stat.py,ma_trend,full_sample_stat,lookahead,[],['lookahead'],['lookahead'],True,,0.999471625674692,1,['future_scramble'],['lookahead']
+ma_trend__missing_costs.py,ma_trend,missing_costs,missing_costs,['missing_costs'],[],['missing_costs'],True,,0.9990462590859608,1,[],"['missing_costs', 'unadjusted_prices']"
+ma_trend__negative_shift.py,ma_trend,negative_shift,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,"['future_scramble', 'noise']",['lookahead']
+ma_trend__parameter_grid.py,ma_trend,parameter_grid,overfitting,['overfitting'],[],['overfitting'],True,0.31746031746031744,0.9881341591184962,60,[],['overfitting']
+ma_trend__same_bar_execution.py,ma_trend,same_bar_execution,lookahead,['lookahead'],[],['lookahead'],True,,0.9990462590859608,1,[],"['lookahead', 'unadjusted_prices']"
+momentum_12_1__clean.py,momentum_12_1,clean,,[],[],[],True,,0.9891116215389,1,[],['unadjusted_prices']
+momentum_12_1__current_universe.py,momentum_12_1,current_universe,survivorship,['survivorship'],[],['survivorship'],True,,0.9891116215389,1,[],['survivorship']
+momentum_12_1__full_sample_stat.py,momentum_12_1,full_sample_stat,lookahead,[],['lookahead'],['lookahead'],True,,0.9993659458336788,1,['future_scramble'],['lookahead']
+momentum_12_1__missing_costs.py,momentum_12_1,missing_costs,missing_costs,['missing_costs'],[],['missing_costs'],True,,0.9891116215389,1,[],['missing_costs']
+momentum_12_1__negative_shift.py,momentum_12_1,negative_shift,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,"['future_scramble', 'noise']","['lookahead', 'unadjusted_prices']"
+momentum_12_1__parameter_grid.py,momentum_12_1,parameter_grid,overfitting,['overfitting'],['overfitting'],['overfitting'],True,0.5833333333333334,0.9555084340250305,60,[],['overfitting']
+momentum_12_1__same_bar_execution.py,momentum_12_1,same_bar_execution,lookahead,['lookahead'],[],['lookahead'],True,,0.9891116215389,1,[],"['lookahead', 'survivorship', 'unadjusted_prices']"
+momentum_12_1__unadjusted_prices.py,momentum_12_1,unadjusted_prices,unadjusted_prices,['unadjusted_prices'],[],['unadjusted_prices'],True,,0.9891116215389,1,[],['unadjusted_prices']
+ridge_forecast__clean.py,ridge_forecast,clean,,[],[],[],True,,0.8037049065337332,1,[],"['lookahead', 'unadjusted_prices']"
+ridge_forecast__fit_before_split.py,ridge_forecast,fit_before_split,data_leakage,['data_leakage'],['lookahead'],"['data_leakage', 'lookahead']",True,,0.9695375434816708,1,['future_scramble'],['data_leakage']
+ridge_forecast__missing_costs.py,ridge_forecast,missing_costs,missing_costs,['missing_costs'],[],['missing_costs'],True,,0.8037049065337332,1,[],['missing_costs']
+ridge_forecast__unadjusted_prices.py,ridge_forecast,unadjusted_prices,unadjusted_prices,['unadjusted_prices'],[],['unadjusted_prices'],True,,0.8037049065337332,1,[],['unadjusted_prices']
+short_term_reversal__backward_fill.py,short_term_reversal,backward_fill,lookahead,['lookahead'],[],['lookahead'],True,,0.359955016001131,1,[],['lookahead']
+short_term_reversal__clean.py,short_term_reversal,clean,,[],[],[],True,,0.359955016001131,1,[],[]
+short_term_reversal__full_sample_stat.py,short_term_reversal,full_sample_stat,lookahead,[],['lookahead'],['lookahead'],True,,0.8953970145758747,1,['future_scramble'],['lookahead']
+short_term_reversal__missing_costs.py,short_term_reversal,missing_costs,missing_costs,['missing_costs'],[],['missing_costs'],True,,0.359955016001131,1,[],['missing_costs']
+short_term_reversal__negative_shift.py,short_term_reversal,negative_shift,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,['future_scramble'],['lookahead']
+short_term_reversal__same_bar_execution.py,short_term_reversal,same_bar_execution,lookahead,['lookahead'],[],['lookahead'],True,,0.359955016001131,1,[],['lookahead']
+vol_scaled_momentum__centered_rolling.py,vol_scaled_momentum,centered_rolling,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,['future_scramble'],['lookahead']
+vol_scaled_momentum__clean.py,vol_scaled_momentum,clean,,[],[],[],True,,0.9867710998750955,1,[],['unadjusted_prices']
+vol_scaled_momentum__current_universe.py,vol_scaled_momentum,current_universe,survivorship,['survivorship'],[],['survivorship'],True,,0.9867710998750955,1,[],"['survivorship', 'unadjusted_prices']"
+vol_scaled_momentum__full_sample_stat.py,vol_scaled_momentum,full_sample_stat,lookahead,[],['lookahead'],['lookahead'],True,,0.9995864570222016,1,['future_scramble'],['lookahead']
+vol_scaled_momentum__negative_shift.py,vol_scaled_momentum,negative_shift,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,"['future_scramble', 'noise']",['lookahead']
+vol_scaled_momentum__parameter_grid.py,vol_scaled_momentum,parameter_grid,overfitting,['overfitting'],['overfitting'],['overfitting'],True,0.5119047619047619,0.9430700049093533,60,[],['overfitting']
+vol_scaled_momentum__same_bar_execution.py,vol_scaled_momentum,same_bar_execution,lookahead,['lookahead'],[],['lookahead'],True,,0.9867710998750955,1,[],"['lookahead', 'unadjusted_prices']"
+zscore_reversion__backward_fill.py,zscore_reversion,backward_fill,lookahead,['lookahead'],[],['lookahead'],True,,0.4978063965982541,1,[],"['lookahead', 'unadjusted_prices']"
+zscore_reversion__centered_rolling.py,zscore_reversion,centered_rolling,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,"['future_scramble', 'noise']",['lookahead']
+zscore_reversion__clean.py,zscore_reversion,clean,,[],[],[],True,,0.4978063965982541,1,[],['unadjusted_prices']
+zscore_reversion__fit_before_split.py,zscore_reversion,fit_before_split,data_leakage,['data_leakage'],['lookahead'],"['data_leakage', 'lookahead']",True,,0.8715512018261934,1,['future_scramble'],"['data_leakage', 'unadjusted_prices']"
+zscore_reversion__missing_costs.py,zscore_reversion,missing_costs,missing_costs,['missing_costs'],[],['missing_costs'],True,,0.4978063965982541,1,[],['missing_costs']
+zscore_reversion__negative_shift.py,zscore_reversion,negative_shift,lookahead,['lookahead'],['lookahead'],['lookahead'],True,,,1,['future_scramble'],['lookahead']

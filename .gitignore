@@ -218,3 +218,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- H0 project
+# Cached market data is reproducible from ingestion jobs; keep it out of git.
+data/raw/*
+!data/raw/.gitkeep
+frontend/node_modules/
+# Runtime caches: CA bundle built from the OS store, LLM response cache, library caches.
+data/cache/
+# Local development state (private Postgres cluster, logs, screenshots).
+.local/

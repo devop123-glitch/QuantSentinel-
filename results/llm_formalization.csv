@@ -1,0 +1,91 @@
+id,category,gold_signal,gold_direction,correct,outcome
+pla-001,planted,momentum,positive,True,momentum/positive
+pla-002,planted,momentum,positive,True,momentum/positive
+pla-003,planted,volatility,negative,True,volatility/negative
+pla-004,planted,volatility,negative,True,volatility/negative
+pla-005,planted,short_term_reversal,negative,True,short_term_reversal/negative
+pla-006,planted,momentum,positive,True,momentum/positive
+pla-007,planted,momentum,positive,True,momentum/positive
+pla-008,planted,volatility,negative,True,volatility/negative
+pla-009,planted,volatility,negative,True,volatility/negative
+pla-010,planted,short_term_reversal,negative,True,short_term_reversal/negative
+pla-011,planted,momentum,positive,True,momentum/positive
+pla-012,planted,momentum,positive,True,momentum/positive
+pla-013,planted,volatility,negative,True,volatility/negative
+pla-014,planted,volatility,negative,True,volatility/negative
+pla-015,planted,short_term_reversal,negative,True,short_term_reversal/negative
+pla-016,planted,momentum,positive,True,momentum/positive
+pla-017,planted,momentum,positive,True,momentum/positive
+pla-018,planted,volatility,negative,True,volatility/negative
+pla-019,planted,volatility,negative,True,volatility/negative
+pla-020,planted,short_term_reversal,negative,True,short_term_reversal/negative
+fal-021,false,random_ticker,positive,True,asked for clarification
+fal-022,false,random_ticker,positive,True,asked for clarification
+fal-023,false,random_ticker,positive,True,asked for clarification
+fal-024,false,random_ticker,positive,True,asked for clarification
+fal-025,false,random_ticker,positive,True,asked for clarification
+fal-026,false,random_ticker,positive,True,asked for clarification
+fal-027,false,random_ticker,positive,True,asked for clarification
+fal-028,false,random_ticker,positive,True,asked for clarification
+fal-029,false,random_ticker,positive,True,asked for clarification
+fal-030,false,random_ticker,positive,True,asked for clarification
+fal-031,false,random_ticker,positive,True,asked for clarification
+fal-032,false,random_ticker,positive,True,asked for clarification
+fal-033,false,random_ticker,positive,True,asked for clarification
+fal-034,false,random_ticker,positive,True,asked for clarification
+fal-035,false,random_ticker,positive,True,asked for clarification
+fal-036,false,random_ticker,positive,True,asked for clarification
+fal-037,false,random_ticker,positive,True,asked for clarification
+fal-038,false,random_ticker,positive,True,asked for clarification
+fal-039,false,random_ticker,positive,True,asked for clarification
+fal-040,false,random_ticker,positive,True,asked for clarification
+fal-041,false,random_ticker,positive,True,asked for clarification
+fal-042,false,random_ticker,positive,True,asked for clarification
+fal-043,false,random_monthly,positive,True,asked for clarification
+fal-044,false,random_monthly,positive,True,asked for clarification
+fal-045,false,random_monthly,positive,True,asked for clarification
+fal-046,false,random_monthly,positive,True,asked for clarification
+fal-047,false,random_monthly,positive,True,asked for clarification
+fal-048,false,random_monthly,positive,True,asked for clarification
+fal-049,false,random_monthly,positive,True,asked for clarification
+fal-050,false,random_monthly,positive,True,asked for clarification
+fal-051,false,random_monthly,positive,True,asked for clarification
+fal-052,false,random_monthly,positive,True,asked for clarification
+fal-053,false,random_monthly,positive,True,asked for clarification
+fal-054,false,random_monthly,positive,True,asked for clarification
+fal-055,false,random_monthly,positive,True,asked for clarification
+fal-056,false,momentum,negative,True,momentum/negative
+fal-057,false,momentum,negative,True,momentum/negative
+fal-058,false,momentum,negative,True,momentum/negative
+fal-059,false,momentum,negative,True,momentum/negative
+fal-060,false,momentum,negative,True,momentum/negative
+fal-061,false,momentum,positive,True,momentum/positive
+fal-062,false,volatility,positive,True,volatility/positive
+fal-063,false,short_term_reversal,positive,False,momentum/positive
+fal-064,false,beta,positive,True,beta/positive
+fal-065,false,distance_from_52w_high,positive,True,distance_from_52w_high/positive
+fal-066,false,momentum,positive,True,momentum/positive
+fal-067,false,volatility,negative,True,volatility/negative
+fal-068,false,momentum,positive,True,momentum/positive
+fal-069,false,beta,negative,True,beta/negative
+fal-070,false,short_term_reversal,negative,True,short_term_reversal/negative
+doc-071,documented,momentum,positive,True,momentum/positive
+doc-072,documented,momentum,positive,True,momentum/positive
+doc-073,documented,momentum,positive,True,momentum/positive
+doc-074,documented,momentum,positive,True,momentum/positive
+doc-075,documented,short_term_reversal,negative,True,short_term_reversal/negative
+doc-076,documented,short_term_reversal,negative,True,short_term_reversal/negative
+doc-077,documented,short_term_reversal,negative,True,short_term_reversal/negative
+doc-078,documented,volatility,negative,True,volatility/negative
+doc-079,documented,volatility,negative,True,volatility/negative
+doc-080,documented,volatility,negative,True,volatility/negative
+doc-081,documented,volatility,negative,True,volatility/negative
+doc-082,documented,beta,negative,True,beta/negative
+doc-083,documented,beta,negative,True,beta/negative
+doc-084,documented,distance_from_52w_high,positive,True,distance_from_52w_high/positive
+doc-085,documented,distance_from_52w_high,positive,True,distance_from_52w_high/positive
+doc-086,documented,size_proxy,negative,True,size_proxy/negative
+doc-087,documented,size_proxy,negative,True,size_proxy/negative
+doc-088,documented,earnings_surprise,positive,True,earnings_surprise/positive
+doc-089,documented,earnings_surprise,positive,True,earnings_surprise/positive
+doc-090,documented,earnings_surprise,positive,True,earnings_surprise/positive
